@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Local docs (not for repo)
+ISSUES_AND_RESOLUTIONS.md
+TUTORIAL.md
+
+# Archives & generated files
+*.zip
+*.pptx
+generate_presentation.py
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.env
